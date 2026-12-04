@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+--color-dark-slate: #162e4f;
+--font-Rokkitt: "Rokkitt" , monospace;
+--font-Mulish: "Mulish" ,sans-serif;
+}
+
+
+@layer components{
+    .add-btns{
+        @apply justify-center items-center cursor-pointer w-full py-3 px-5 rounded-lg border-gray-300 border-2 hover:-translate-y-0.5 hover:shadow-lg transition-all duration-150
+    }
+
+    .inner-add-btns{
+        @apply flex justify-center items-center space-x-3  text-nowrap
+    }
+}
+
+@layer utilities {
+    .flex-center{
+        @apply flex justify-center items-center
+
+    }
+
+}
